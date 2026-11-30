@@ -1,94 +1,71 @@
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7F52FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Frontend+%26+Backend+Dev;Embedded+%26+IoT+Explorer;Cloud+Security+Enthusiast" alt="Typing SVG" />
-  </a>
+👋 Hi there!
+🌍 Software Engineer (Frontend, Backend & Cloud Security)
+🚀 Specialized in secure application architecture, IoT & embedded systems, and production-grade Web/Mobile apps
+🔭 Currently building: FreeRTOS embedded applications, SCADA/IoT honeypots, and real-time sensor networks
+💡 Combining engineering precision, security awareness, and full-stack technical depth
+
+🚀 Tech Stack & Skills
+💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=C9D1D9" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=C9D1D9" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=C9D1D9" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=C9D1D9" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-161B22?style=for-the-badge&logo=kotlin&logoColor=C9D1D9" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/MATLAB-161B22?style=for-the-badge&logo=mathworks&logoColor=C9D1D9" alt="MATLAB" />
 </p>
 
-# 👋 Hi there!
-
-🌍 **Software Engineer (Frontend, Backend & Cloud Security)**  
-🚀 **Specialized in** secure application architecture, IoT & embedded systems, and production-grade Web/Mobile apps  
-🔭 **Currently building:** FreeRTOS embedded applications, SCADA/IoT honeypots, and real-time sensor networks  
-💡 Combining engineering precision, security awareness, and full-stack technical depth    
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Wong2023&color=7F52FF&style=for-the-badge" alt="Profile Views" />
+🌐 Web Technologies & Mobile
+<p>
+  <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=C9D1D9" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=C9D1D9" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Angular-161B22?style=for-the-badge&logo=angular&logoColor=C9D1D9" alt="Angular" />
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=C9D1D9" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-161B22?style=for-the-badge&logo=django&logoColor=C9D1D9" alt="Django" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=for-the-badge&logo=jetpackcompose&logoColor=C9D1D9" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=C9D1D9" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=C9D1D9" alt="CSS3" />
 </p>
 
----
-
-### 🚀 Tech Stack & Skills
-
-#### 💻 Programming Languages
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-#### 🌐 Web Technologies & Mobile
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=android&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-#### 🗄️ Databases, Backend & Data Science
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-#### ☁️ DevOps, Tools & CI/CD
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-#### 🛡️ Cybersecurity, Networking & Embedded
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-112B3C?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=for-the-badge)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
-
-
----
-
-### 📜 Certificates & Courses
-
-<details>
-  <summary><b>🔍 Посмотреть список сертификатов</b></summary>
-  <br>
-  
-  - 🎓 **Big Data 101** (20.01.2026)
-  - 🎓 **Signal Processing** (23.01.2026)
-  - 🎓 **Wireless Communications** (23.01.2026)
-  - 🎓 **Fortinet Networking Fundamentals** (08.02.2026)
-</details>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Wong2023&theme=tokyonight&hide_border=true" alt="Wong2023 GitHub Streak" />
+🗄️ Databases, Backend & Data Science
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=C9D1D9" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=C9D1D9" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Elasticsearch-161B22?style=for-the-badge&logo=elasticsearch&logoColor=C9D1D9" alt="Elasticsearch" />
+  <img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=C9D1D9" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=C9D1D9" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=C9D1D9" alt="Pandas" />
 </p>
 
----
-
-### 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+☁️ DevOps, Tools & CI/CD
+<p>
+  <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=C9D1D9" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=C9D1D9" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=C9D1D9" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=C9D1D9" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=C9D1D9" alt="Nginx" />
 </p>
 
----
+🛡️ Cybersecurity, Networking & Embedded
+<p>
+  <img src="https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&logo=espressif&logoColor=C9D1D9" alt="ESP32" />
+  <img src="https://img.shields.io/badge/FreeRTOS-161B22?style=for-the-badge&logo=arm&logoColor=C9D1D9" alt="FreeRTOS" />
+  <img src="https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&logo=arduino&logoColor=C9D1D9" alt="Arduino" />
+  <img src="https://img.shields.io/badge/PlatformIO-161B22?style=for-the-badge&logo=platformio&logoColor=C9D1D9" alt="PlatformIO" />
+  <img src="https://img.shields.io/badge/Wireshark-161B22?style=for-the-badge&logo=wireshark&logoColor=C9D1D9" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=C9D1D9" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Modbus_/_S7comm-161B22?style=for-the-badge&logo=siemens&logoColor=C9D1D9" alt="ICS/SCADA" />
+</p>
 
-### ✍️ Random Dev Quote
+📜 Certificates & Courses
+🔍 Посмотреть список сертификатов
 
-![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+- 🎓 Big Data 101 (20.01.2026)
+- 🎓 Signal Processing (23.01.2026)
+- 🎓 Wireless Communications (23.01.2026)
+- 🎓 Fortinet Networking Fundamentals (08.02.2026)
+📊 GitHub Stats
+
+🐍 Contribution Activity
+
+✍️ Random Dev Quote
