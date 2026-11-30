@@ -1,63 +1,64 @@
-👋 Hi there!
-🌍 Software Engineer (Frontend, Backend & Cloud Security)
-🚀 Specialized in secure application architecture, IoT & embedded systems, and production-grade Web/Mobile apps
-🔭 Currently building: FreeRTOS embedded applications, SCADA/IoT honeypots, and real-time sensor networks
+# 👋 Hi there!
+
+🌍 **Software Engineer (Frontend, Backend & Cloud Security)**  
+🚀 **Specialized in** secure application architecture, IoT & embedded systems, and production-grade Web/Mobile apps  
+🔭 **Currently building:** FreeRTOS embedded applications, SCADA/IoT honeypots, and real-time sensor networks  
 💡 Combining engineering precision, security awareness, and full-stack technical depth
 
-🚀 Tech Stack & Skills
-💻 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=79C0FF" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-21262D?style=for-the-badge&logo=cplusplus&logoColor=79C0FF" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-21262D?style=for-the-badge&logo=javascript&logoColor=79C0FF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-21262D?style=for-the-badge&logo=typescript&logoColor=79C0FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Kotlin-21262D?style=for-the-badge&logo=kotlin&logoColor=79C0FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/MATLAB-21262D?style=for-the-badge&logo=mathworks&logoColor=79C0FF" alt="MATLAB" />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Wong2023&color=7AA2F7&style=for-the-badge" alt="Profile Views" />
 </p>
 
-🌐 Web Technologies & Mobile
-<p>
-  <img src="https://img.shields.io/badge/React-21262D?style=for-the-badge&logo=react&logoColor=58A6FF" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-21262D?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Angular-21262D?style=for-the-badge&logo=angular&logoColor=58A6FF" alt="Angular" />
-  <img src="https://img.shields.io/badge/Node.js-21262D?style=for-the-badge&logo=nodedotjs&logoColor=58A6FF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Django-21262D?style=for-the-badge&logo=django&logoColor=58A6FF" alt="Django" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-21262D?style=for-the-badge&logo=jetpackcompose&logoColor=58A6FF" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/HTML5-21262D?style=for-the-badge&logo=html5&logoColor=58A6FF" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-21262D?style=for-the-badge&logo=css3&logoColor=58A6FF" alt="CSS3" />
-</p>
+---
 
-🗄️ Databases, Backend & Data Science
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=for-the-badge&logo=postgresql&logoColor=D2A8FF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-21262D?style=for-the-badge&logo=mongodb&logoColor=D2A8FF" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Elasticsearch-21262D?style=for-the-badge&logo=elasticsearch&logoColor=D2A8FF" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/PyTorch-21262D?style=for-the-badge&logo=pytorch&logoColor=D2A8FF" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/NumPy-21262D?style=for-the-badge&logo=numpy&logoColor=D2A8FF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-21262D?style=for-the-badge&logo=pandas&logoColor=D2A8FF" alt="Pandas" />
-</p>
+### 🚀 Tech Stack & Skills
 
-☁️ DevOps, Tools & CI/CD
-<p>
-  <img src="https://img.shields.io/badge/Docker-21262D?style=for-the-badge&logo=docker&logoColor=79C0FF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-21262D?style=for-the-badge&logo=linux&logoColor=79C0FF" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-21262D?style=for-the-badge&logo=git&logoColor=79C0FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-21262D?style=for-the-badge&logo=githubactions&logoColor=79C0FF" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Nginx-21262D?style=for-the-badge&logo=nginx&logoColor=79C0FF" alt="Nginx" />
-</p>
+#### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&logo=python&logoColor=7AA2F7)
+![C++](https://img.shields.io/badge/C++-1A1B27?style=for-the-badge&logo=cplusplus&logoColor=7AA2F7)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1B27?style=for-the-badge&logo=javascript&logoColor=7AA2F7)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1B27?style=for-the-badge&logo=typescript&logoColor=7AA2F7)
+![Kotlin](https://img.shields.io/badge/Kotlin-1A1B27?style=for-the-badge&logo=kotlin&logoColor=7AA2F7)
+![MATLAB](https://img.shields.io/badge/MATLAB-1A1B27?style=for-the-badge&logo=mathworks&logoColor=7AA2F7)
 
-🛡️ Cybersecurity, Networking & Embedded
-<p>
-  <img src="https://img.shields.io/badge/ESP32-21262D?style=for-the-badge&logo=espressif&logoColor=7EE787" alt="ESP32" />
-  <img src="https://img.shields.io/badge/FreeRTOS-21262D?style=for-the-badge&logo=arm&logoColor=7EE787" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/Arduino-21262D?style=for-the-badge&logo=arduino&logoColor=7EE787" alt="Arduino" />
-  <img src="https://img.shields.io/badge/PlatformIO-21262D?style=for-the-badge&logo=platformio&logoColor=7EE787" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/Wireshark-21262D?style=for-the-badge&logo=wireshark&logoColor=7EE787" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Kali_Linux-21262D?style=for-the-badge&logo=kalilinux&logoColor=7EE787" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Modbus_/_S7comm-21262D?style=for-the-badge&logo=siemens&logoColor=7EE787" alt="ICS/SCADA" />
-</p>
+#### 🌐 Web Technologies & Mobile
+![React](https://img.shields.io/badge/React-1A1B27?style=for-the-badge&logo=react&logoColor=7AA2F7)
+![Next.js](https://img.shields.io/badge/Next.js-1A1B27?style=for-the-badge&logo=nextdotjs&logoColor=7AA2F7)
+![Angular](https://img.shields.io/badge/Angular-1A1B27?style=for-the-badge&logo=angular&logoColor=7AA2F7)
+![Node.js](https://img.shields.io/badge/Node.js-1A1B27?style=for-the-badge&logo=nodedotjs&logoColor=7AA2F7)
+![Django](https://img.shields.io/badge/Django-1A1B27?style=for-the-badge&logo=django&logoColor=7AA2F7)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-1A1B27?style=for-the-badge&logo=jetpackcompose&logoColor=7AA2F7)
+![HTML5](https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&logo=html5&logoColor=7AA2F7)
+![CSS3](https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&logo=css3&logoColor=7AA2F7)
 
-📜 Certificates & Courses
+#### 🗄️ Databases, Backend & Data Science
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1A1B27?style=for-the-badge&logo=postgresql&logoColor=7AA2F7)
+![MongoDB](https://img.shields.io/badge/MongoDB-1A1B27?style=for-the-badge&logo=mongodb&logoColor=7AA2F7)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1A1B27?style=for-the-badge&logo=elasticsearch&logoColor=7AA2F7)
+![PyTorch](https://img.shields.io/badge/PyTorch-1A1B27?style=for-the-badge&logo=pytorch&logoColor=7AA2F7)
+![NumPy](https://img.shields.io/badge/NumPy-1A1B27?style=for-the-badge&logo=numpy&logoColor=7AA2F7)
+![Pandas](https://img.shields.io/badge/Pandas-1A1B27?style=for-the-badge&logo=pandas&logoColor=7AA2F7)
+
+#### ☁️ DevOps, Tools & CI/CD
+![Docker](https://img.shields.io/badge/Docker-1A1B27?style=for-the-badge&logo=docker&logoColor=7AA2F7)
+![Linux](https://img.shields.io/badge/Linux-1A1B27?style=for-the-badge&logo=linux&logoColor=7AA2F7)
+![Git](https://img.shields.io/badge/Git-1A1B27?style=for-the-badge&logo=git&logoColor=7AA2F7)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1A1B27?style=for-the-badge&logo=githubactions&logoColor=7AA2F7)
+![Nginx](https://img.shields.io/badge/Nginx-1A1B27?style=for-the-badge&logo=nginx&logoColor=7AA2F7)
+
+#### 🛡️ Cybersecurity, Networking & Embedded
+![ESP32](https://img.shields.io/badge/ESP32-1A1B27?style=for-the-badge&logo=espressif&logoColor=7AA2F7)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-1A1B27?style=for-the-badge&logo=arm&logoColor=7AA2F7)
+![Arduino](https://img.shields.io/badge/Arduino-1A1B27?style=for-the-badge&logo=arduino&logoColor=7AA2F7)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-1A1B27?style=for-the-badge&logo=platformio&logoColor=7AA2F7)
+![Wireshark](https://img.shields.io/badge/Wireshark-1A1B27?style=for-the-badge&logo=wireshark&logoColor=7AA2F7)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-1A1B27?style=for-the-badge&logo=kalilinux&logoColor=7AA2F7)
+![Modbus / S7comm](https://img.shields.io/badge/Modbus_/_S7comm-1A1B27?style=for-the-badge&logo=siemens&logoColor=7AA2F7)
+
+---
+
+### 📜 Certificates & Courses
+
 <details>
   <summary>🔍 Посмотреть список сертификатов</summary>
   <br>
@@ -69,20 +70,24 @@
 
 </details>
 
-📊 GitHub Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Wong2023&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wong2023&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Wong2023&theme=tokyonight&hide_border=true" alt="Wong2023 GitHub Streak" />
 </p>
 
-🐍 Contribution Activity
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wong2023/Wong2023/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wong2023/Wong2023/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Wong2023/Wong2023/output/github-snake.svg" />
-</picture>
+---
 
-✍️ Random Dev Quote
-<p>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Random Dev Quote" />
+### 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
+
+---
+
+### ✍️ Random Dev Quote
+
+![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
